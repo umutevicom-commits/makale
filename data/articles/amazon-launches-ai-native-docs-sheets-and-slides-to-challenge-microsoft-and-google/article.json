@@ -1,0 +1,43 @@
+{
+  "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+  "slug": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+  "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+  "news_id": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+  "date": "30 November 2026",
+  "author": "Lauren Forristal",
+  "tags": [],
+  "body_paragraphs": [
+    "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps.",
+    "The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets, and presentation tools. The apps are meant to let employees and AI agents work together on files in the cloud.",
+    "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools. They can apparently update information, leave comments, respond to feedback, and make tracked changes directly inside files. The agents also have their own cursor, allowing employees to see exactly where an AI agent is working in a file.",
+    "Plus, each employee can bring their personalized context into a file, such as details about their projects, conversations, and past decisions. For example, a sales manager could ask an AI agent to update a paragraph in a presentation using customer feedback from an email sent the previous week.",
+    "Quick can also spot new information that might affect work in progress, such as a colleague’s comment, a customer email, or breaking news, and suggest changes to the draft.",
+    "Amazon’s foray into the productivity space comes as competition heats up, with AI companies looking to challenge Microsoft and Google’s long-standing dominance. In September, OpenAI introduced Space and Pages in ChatGPT, and Anthropic recently launched Docs and Slides to Claude.",
+    "This isn’t Amazon’s first attempt to break into the office productivity market: Its earlier effort, WorkDocs, struggled to gain traction, and the company eventually shut it down. Quick was originally launched last year as Amazon Quick Suite and later got integrations for Microsoft Word, Excel, PowerPoint, and Outlook.",
+    "Quick Docs will enter preview in December, followed by Quick Sheets and Quick Slides in January 2027. Pricing for AWS Quick starts at $20 per user, per month."
+  ],
+  "images": [
+    {
+      "url": "https://umutevicom-commits.github.io/makale/data/images/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/AWS-QuickDocs-e1796045482161.png",
+      "alt": "QuickDocs"
+    },
+    {
+      "url": "https://umutevicom-commits.github.io/makale/data/images/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/AWS-Quick-e1796045520819.png",
+      "alt": ""
+    }
+  ],
+  "videos": [],
+  "fetched_at": "2026-12-01T09:13:28.221740+00:00",
+  "title_tr": "Amazon, Microsoft ve Google'a meydan okumak için yapay zekâ tabanlı Docs, Sheets ve Slides'ı piyasaya sürüyor",
+  "body_paragraphs_tr": [
+    "Microsoft ve Google'ın artık üretkenlik alanında yeni bir rakibi var: Amazon Web Services (AWS), pazartesi günü, yapay zekâ destekli yeni bir dizi üretkenlik uygulaması sunan yapay zekâ tabanlı çalışma alanı AWS Quick'te yapılan güncellemeleri duyurdu.",
+    "Şirket, geleneksel Word belgelerine, elektronik tablolara ve sunum araçlarına yapay zekâ tabanlı alternatifler olarak tasarlanan Quick Docs, Quick Sheets ve Quick Slides'ı kullanıma sunuyor. Bu uygulamalar, çalışanların ve yapay zekâ ajanlarının buluttaki dosyalar üzerinde birlikte çalışmasını sağlamak üzere tasarlanmıştır.",
+    "AWS, Quick adı verilen araçlardaki yapay zekâ ajanlarının bu araçlarda aktif bir rol oynayabileceğini söylüyor. Görünüşe göre bu aracılar bilgileri güncelleyebilir, yorum yazabilir, geri bildirimlere yanıt verebilir ve doğrudan dosyaların içinde izlenen değişiklikler yapabilir. Ajanların ayrıca kendi imleçleri de vardır, bu da çalışanların bir yapay zekâ ajanının dosyada tam olarak nerede çalıştığını görmelerini sağlar.",
+    "Ayrıca her çalışan, projeleri, sohbetleri ve geçmiş kararlarıyla ilgili ayrıntılar gibi kişiselleştirilmiş bağlamını bir dosyaya aktarabilir. Örneğin, bir satış müdürü bir yapay zekâ temsilcisinden, önceki hafta gönderilen bir e-postadaki müşteri geri bildirimlerini kullanarak bir sunumdaki bir paragrafı güncellemesini isteyebilir.",
+    "Quick ayrıca bir iş arkadaşının yorumu, bir müşteriden gelen e-posta veya son dakika haberleri gibi devam eden çalışmayı etkileyebilecek yeni bilgileri tespit edebilir ve taslakta değişiklikler önerebilir.",
+    "Amazon'un üretkenlik alanına girişi, yapay zekâ şirketlerinin Microsoft ve Google'ın uzun süredir devam eden hakimiyetine meydan okumaya çalıştığı bir dönemde, rekabetin kızıştığı bir sırada gerçekleşiyor. Eylül ayında OpenAI, ChatGPT'de Space ve Pages'i tanıttı ve Anthropic kısa süre önce Claude'a Docs ve Slides'ı ekledi.",
+    "Bu, Amazon'un ofis üretkenliği pazarına girme yönündeki ilk girişimi değil: Daha önceki girişimi WorkDocs, ilgi görmekte zorlandı ve şirket sonunda bu hizmeti kapattı. Quick, geçen yıl Amazon Quick Suite olarak piyasaya sürüldü ve daha sonra Microsoft Word, Excel, PowerPoint ve Outlook ile entegrasyonlar kazandı.",
+    "Quick Docs Aralık ayında ön izlemeye sunulacak ve ardından Ocak 2027'de Quick Sheets ve Quick Slides gelecek. AWS Quick fiyatlandırması kullanıcı başına aylık 20 $'dan başlamaktadır."
+  ],
+  "tags_tr": []
+}

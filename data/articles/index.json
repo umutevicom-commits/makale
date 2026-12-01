@@ -1,5 +1,45 @@
 [
   {
+    "slug": "apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+    "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+    "date": "30 November 2026",
+    "fetched_at": "2026-12-01T09:15:10.641782+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "6975a0494172b461d13aa84f5ea6e122d2c19504fb178b2efc73aa1ec614eb94"
+  },
+  {
+    "slug": "apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard",
+    "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
+    "date": "30 November 2026",
+    "fetched_at": "2026-12-01T09:14:47.338627+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "c2561985c265a1197b58288b9e31f40b1d6a4a8c99c722ca1618ebc02cc6f191"
+  },
+  {
+    "slug": "anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+    "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+    "date": "30 November 2026",
+    "fetched_at": "2026-12-01T09:13:50.603179+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "a57b2904c93d2ec526353a0eb5b4f6eae9cadfdde30049bd48d51b40f11acaff"
+  },
+  {
+    "slug": "amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+    "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+    "date": "30 November 2026",
+    "fetched_at": "2026-12-01T09:13:28.221740+00:00",
+    "status": "ok",
+    "retries": 0,
+    "last_error": "",
+    "content_hash": "2c94f01b8033e86bebe43794da9c3f3eadc2d4880c52b0205c3451d602c1776a"
+  },
+  {
     "content_hash": "26d472ecfb00b7efc05aeaf658dc6f7aabed0a87e16fca29d172c419b6c4e768",
     "date": "25 November 2026",
     "fetched_at": "2026-11-26T01:30:13.516214+00:00",
